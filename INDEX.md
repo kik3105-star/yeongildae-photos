@@ -1,208 +1,225 @@
-# 영일대횟집 사진 자료
+# 사진 보관함 INDEX
 
-매장 실사 사진입니다. 폴더별로 정리해 두었으니, 원고 쓸 때 파일명으로 골라 쓰세요.
+- 총 **188장** · 합계 **46.2MB** · 장당 평균 240KB (최대 555KB)
+- 규격: 긴 변 1600px, JPEG 품질 82, 촬영 위치(GPS)·카메라 정보 제거 — 블로그·카페·릴스 어디에 올려도 그대로 쓸 수 있는 크기입니다.
+- 폴더: `food/` 102장 · `interior/` 21장 · `exterior/` 5장 · `pohang/` 60장
 
-## exterior
-- `exterior/facade_01.jpg`
-- `exterior/facade_02.jpg`
-- `exterior/facade_03.jpg`
-- `exterior/facade_04.jpg`
-- `exterior/facade_05.jpg`
-- `exterior/facade_06.jpg`
-- `exterior/facade_07.jpg`
-- `exterior/facade_08.jpg`
-- `exterior/facade_09.jpg`
-- `exterior/facade_night_01.jpg`
-- `exterior/parking_01.jpg`
-- `exterior/sign_01.jpg`
-- `exterior/sign_02.jpg`
-- `exterior/sign_03.jpg`
+## 쓰는 법 (카페 4곳·블로그 세트 구성)
 
-## food
-- `food/albap_01.jpg`
-- `food/albap_02.jpg`
-- `food/albap_03.jpg`
-- `food/albap_04.jpg`
-- `food/albap_05.jpg`
-- `food/albap_06.jpg`
-- `food/albap_07.jpg`
-- `food/daebangeo_01.jpg`
-- `food/daebangeo_02.jpg`
-- `food/daebangeo_03.jpg`
-- `food/daegae_01.jpg`
-- `food/daegae_02.jpg`
-- `food/daegae_03.jpg`
-- `food/daegae_04.jpg`
-- `food/daegae_05.jpg`
-- `food/daegae_06.jpg`
-- `food/daegae_07.jpg`
-- `food/daegae_08.jpg`
-- `food/daegae_09.jpg`
-- `food/daegae_10.jpg`
-- `food/daegae_11.jpg`
-- `food/daegae_12.jpg`
-- `food/hoe_plate_01.jpg`
-- `food/hoe_plate_02.jpg`
-- `food/hoe_plate_03.jpg`
-- `food/hoe_plate_04.jpg`
-- `food/hoe_plate_05.jpg`
-- `food/hoe_plate_06.jpg`
-- `food/hoe_plate_07.jpg`
-- `food/hoe_plate_08.jpg`
-- `food/hoe_plate_09.jpg`
-- `food/hoe_plate_10.jpg`
-- `food/hoe_plate_11.jpg`
-- `food/hoe_plate_12.jpg`
-- `food/hoe_plate_13.jpg`
-- `food/jeon_01.jpg`
-- `food/jeon_02.jpg`
-- `food/jeon_03.jpg`
-- `food/jeonbokjuk_01.jpg`
-- `food/jeonbokjuk_02.jpg`
-- `food/jeonbokjuk_03.jpg`
-- `food/maeuntang_01.jpg`
-- `food/maeuntang_02.jpg`
-- `food/maeuntang_03.jpg`
-- `food/maeuntang_04.jpg`
-- `food/maeuntang_05.jpg`
-- `food/maeuntang_06.jpg`
-- `food/maeuntang_07.jpg`
-- `food/maeuntang_08.jpg`
-- `food/modumhoe_01.jpg`
-- `food/modumhoe_02.jpg`
-- `food/modumhoe_03.jpg`
-- `food/modumhoe_04.jpg`
-- `food/modumhoe_05.jpg`
-- `food/modumhoe_06.jpg`
-- `food/mulhoe_01.jpg`
-- `food/mulhoe_02.jpg`
-- `food/mulhoe_03.jpg`
-- `food/mulhoe_04.jpg`
-- `food/mulhoe_05.jpg`
-- `food/mulhoe_06.jpg`
-- `food/mulhoe_bibim_01.jpg`
-- `food/mulhoe_bibim_02.jpg`
-- `food/mulhoe_noodle_01.jpg`
-- `food/mulhoe_noodle_02.jpg`
-- `food/mulhoe_noodle_03.jpg`
-- `food/sauce_01.jpg`
-- `food/sauce_02.jpg`
-- `food/table_set_01.jpg`
-- `food/table_set_02.jpg`
-- `food/table_set_03.jpg`
-- `food/table_set_04.jpg`
-- `food/table_set_05.jpg`
-- `food/table_set_06.jpg`
-- `food/table_set_07.jpg`
-- `food/table_set_08.jpg`
-- `food/table_set_09.jpg`
-- `food/table_set_10.jpg`
-- `food/table_set_11.jpg`
-- `food/table_set_12.jpg`
-- `food/table_set_13.jpg`
-- `food/table_set_14.jpg`
-- `food/table_set_15.jpg`
-- `food/table_set_16.jpg`
-- `food/table_set_17.jpg`
-- `food/table_set_18.jpg`
-- `food/table_set_19.jpg`
-- `food/table_set_20.jpg`
-- `food/table_set_21.jpg`
-- `food/table_set_22.jpg`
-- `food/table_set_23.jpg`
-- `food/table_set_24.jpg`
-- `food/table_set_25.jpg`
-- `food/table_set_26.jpg`
-- `food/table_set_27.jpg`
-- `food/table_set_28.jpg`
-- `food/table_set_29.jpg`
-- `food/table_set_30.jpg`
-- `food/table_set_31.jpg`
-- `food/table_set_32.jpg`
-- `food/table_set_33.jpg`
-- `food/table_set_34.jpg`
+한 세트를 이 순서로 고르면 카페 4곳과 블로그에 그대로 올릴 수 있습니다.
 
-## interior
-- `interior/aquarium_01.jpg`
-- `interior/aquarium_02.jpg`
-- `interior/hall_01.jpg`
-- `interior/hall_02.jpg`
-- `interior/hall_03.jpg`
-- `interior/hall_04.jpg`
-- `interior/hall_05.jpg`
-- `interior/hall_06.jpg`
-- `interior/hall_07.jpg`
-- `interior/hall_08.jpg`
-- `interior/hall_09.jpg`
-- `interior/hall_10.jpg`
-- `interior/hall_11.jpg`
-- `interior/hall_12.jpg`
-- `interior/room_01.jpg`
-- `interior/room_02.jpg`
-- `interior/room_03.jpg`
-- `interior/window_seat_01.jpg`
-- `interior/window_seat_02.jpg`
-- `interior/window_seat_03.jpg`
-- `interior/xmas_tree_01.jpg`
+1. **도입컷** — `exterior/` 외관·간판, 또는 `pohang/` 영일대 바다
+2. **인테리어컷** — `interior/` 2층 홀·창가 자리·수족관
+3. **음식 상세** — `food/` 모둠회·물회·매운탕 등 접시 근접
+4. **마무리** — `food/` 상차림 전경 또는 `pohang/` 야경·노을
 
-## pohang
-- `pohang/coast_walk_01.jpg`
-- `pohang/coast_walk_02.jpg`
-- `pohang/guryongpo_01.jpg`
-- `pohang/guryongpo_official_01.jpg`
-- `pohang/guryongpo_official_02.jpg`
-- `pohang/guryongpo_official_03.jpg`
-- `pohang/hwanho_garden_01.jpg`
-- `pohang/hwanho_garden_02.jpg`
-- `pohang/hwanho_garden_official_01.jpg`
-- `pohang/hwanho_garden_official_02.jpg`
-- `pohang/igari_official_01.jpg`
-- `pohang/igari_official_02.jpg`
-- `pohang/igari_official_03.jpg`
-- `pohang/igari_official_04.jpg`
-- `pohang/igari_official_05.jpg`
-- `pohang/jukdo_market_01.jpg`
-- `pohang/jukdo_market_02.jpg`
-- `pohang/jukdo_market_03.jpg`
-- `pohang/jukdo_market_official_01.jpg`
-- `pohang/jukdo_market_official_02.jpg`
-- `pohang/night_view_01.jpg`
-- `pohang/night_view_02.jpg`
-- `pohang/night_view_03.jpg`
-- `pohang/songdo_official_01.jpg`
-- `pohang/songdo_official_02.jpg`
-- `pohang/spacewalk_01.jpg`
-- `pohang/spacewalk_02.jpg`
-- `pohang/spacewalk_03.jpg`
-- `pohang/spacewalk_04.jpg`
-- `pohang/spacewalk_05.jpg`
-- `pohang/spacewalk_06.jpg`
-- `pohang/spacewalk_07.jpg`
-- `pohang/spacewalk_08.jpg`
-- `pohang/spacewalk_09.jpg`
-- `pohang/spacewalk_official_01.jpg`
-- `pohang/spacewalk_official_02.jpg`
-- `pohang/sunset_01.jpg`
-- `pohang/sunset_02.jpg`
-- `pohang/sunset_03.jpg`
-- `pohang/sunset_04.jpg`
-- `pohang/yeongildae_beach_01.jpg`
-- `pohang/yeongildae_beach_02.jpg`
-- `pohang/yeongildae_beach_03.jpg`
-- `pohang/yeongildae_beach_04.jpg`
-- `pohang/yeongildae_beach_official_01.jpg`
-- `pohang/yeongildae_beach_official_02.jpg`
-- `pohang/yeongildae_beach_official_03.jpg`
-- `pohang/yeongildae_street_01.jpg`
-- `pohang/yeongildae_street_02.jpg`
-- `pohang/yeongildae_street_03.jpg`
-- `pohang/yeongildae_street_04.jpg`
-- `pohang/yeongildae_street_05.jpg`
-- `pohang/yeongildae_street_06.jpg`
-- `pohang/yeongildae_street_07.jpg`
-- `pohang/yeongildae_view_01.jpg`
-- `pohang/yeongildae_view_02.jpg`
-- `pohang/yeongildae_view_03.jpg`
-- `pohang/yeongiljeong_01.jpg`
-- `pohang/yeongiljeong_02.jpg`
-- `pohang/yeongiljeong_03.jpg`
+표의 "추천 게시 위치"는 그 사진이 가장 잘 맞는 자리입니다. 같은 요리의 다른 컷이 필요하면 표에서 같은 설명이 붙은 파일을 골라 쓰면 됩니다.
+`pohang/`의 `*_official` 파일은 한국관광공사 공공누리 사진이라 **출처 표시**가 필요합니다 — `pohang/CREDITS.md` 참고.
+
+## food/ — 음식 (회·물회·매운탕·대게·알밥) (102장)
+
+| 파일 | 내용 | 추천 게시 위치 |
+| --- | --- | --- |
+| `albap_01.jpg` | 알밥, 날치알과 회를 올린 밥 — 1/7, 세로 | 점심 메뉴 소개 · 카페 3번 컷(음식 상세) |
+| `albap_02.jpg` | 알밥, 날치알과 회를 올린 밥 — 2/7, 세로 | 점심 메뉴 소개 · 블로그 본문 음식 컷 |
+| `albap_03.jpg` | 알밥, 날치알과 회를 올린 밥 — 3/7, 세로 | 점심 메뉴 소개 · 릴스 스틸 |
+| `albap_04.jpg` | 알밥, 날치알과 회를 올린 밥 — 4/7, 가로 | 점심 메뉴 소개 · 카페 4번 컷(마무리) |
+| `albap_05.jpg` | 알밥, 날치알과 회를 올린 밥 — 5/7, 세로 | 점심 메뉴 소개 · 카페 3번 컷(음식 상세) |
+| `albap_06.jpg` | 알밥, 날치알과 회를 올린 밥 — 6/7, 세로 | 점심 메뉴 소개 · 블로그 본문 음식 컷 |
+| `albap_07.jpg` | 알밥, 날치알과 회를 올린 밥 — 7/7, 가로 | 점심 메뉴 소개 · 릴스 스틸 |
+| `daebangeo_01.jpg` | 대방어회, 겨울 대방어 회 접시 — 1/3, 세로 | 겨울 대방어 글 상세컷 · 카페 4번 컷(마무리) |
+| `daebangeo_02.jpg` | 대방어회, 겨울 대방어 회 접시 — 2/3, 가로 | 겨울 대방어 글 상세컷 · 카페 3번 컷(음식 상세) |
+| `daebangeo_03.jpg` | 대방어회, 겨울 대방어 회 접시 — 3/3, 가로 | 겨울 대방어 글 상세컷 · 블로그 본문 음식 컷 |
+| `daegae_01.jpg` | 대게 상차림, 대게를 올린 상 — 1/12, 세로 | 대게 글 대표컷 · 릴스 스틸 |
+| `daegae_02.jpg` | 대게 상차림, 대게를 올린 상 — 2/12, 세로 | 대게 글 대표컷 · 카페 4번 컷(마무리) |
+| `daegae_03.jpg` | 대게 상차림, 대게를 올린 상 — 3/12, 세로 | 대게 글 대표컷 · 카페 3번 컷(음식 상세) |
+| `daegae_04.jpg` | 대게 상차림, 대게를 올린 상 — 4/12, 세로 | 대게 글 대표컷 · 블로그 본문 음식 컷 |
+| `daegae_05.jpg` | 대게 상차림, 대게를 올린 상 — 5/12, 가로 | 대게 글 대표컷 · 릴스 스틸 |
+| `daegae_06.jpg` | 대게 상차림, 대게를 올린 상 — 6/12, 가로 | 대게 글 대표컷 · 카페 4번 컷(마무리) |
+| `daegae_07.jpg` | 대게 상차림, 대게를 올린 상 — 7/12, 세로 | 대게 글 대표컷 · 카페 3번 컷(음식 상세) |
+| `daegae_08.jpg` | 대게 상차림, 대게를 올린 상 — 8/12, 세로 | 대게 글 대표컷 · 블로그 본문 음식 컷 |
+| `daegae_09.jpg` | 대게 상차림, 대게를 올린 상 — 9/12, 세로 | 대게 글 대표컷 · 릴스 스틸 |
+| `daegae_10.jpg` | 대게 상차림, 대게를 올린 상 — 10/12, 가로 | 대게 글 대표컷 · 카페 4번 컷(마무리) |
+| `daegae_11.jpg` | 대게 상차림, 대게를 올린 상 — 11/12, 가로 | 대게 글 대표컷 · 카페 3번 컷(음식 상세) |
+| `daegae_12.jpg` | 대게 상차림, 대게를 올린 상 — 12/12, 세로 | 대게 글 대표컷 · 블로그 본문 음식 컷 |
+| `hoe_plate_01.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 1/13, 세로 | 블로그 음식 상세컷 · 릴스 스틸 |
+| `hoe_plate_02.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 2/13, 가로 | 블로그 음식 상세컷 · 카페 4번 컷(마무리) |
+| `hoe_plate_03.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 3/13, 세로 | 블로그 음식 상세컷 · 카페 3번 컷(음식 상세) |
+| `hoe_plate_04.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 4/13, 가로 | 블로그 음식 상세컷 · 블로그 본문 음식 컷 |
+| `hoe_plate_05.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 5/13, 가로 | 블로그 음식 상세컷 · 릴스 스틸 |
+| `hoe_plate_06.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 6/13, 가로 | 블로그 음식 상세컷 · 카페 4번 컷(마무리) |
+| `hoe_plate_07.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 7/13, 가로 | 블로그 음식 상세컷 · 카페 3번 컷(음식 상세) |
+| `hoe_plate_08.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 8/13, 가로 | 블로그 음식 상세컷 · 블로그 본문 음식 컷 |
+| `hoe_plate_09.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 9/13, 세로 | 블로그 음식 상세컷 · 릴스 스틸 |
+| `hoe_plate_10.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 10/13, 세로 | 블로그 음식 상세컷 · 카페 4번 컷(마무리) |
+| `hoe_plate_11.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 11/13, 세로 | 블로그 음식 상세컷 · 카페 3번 컷(음식 상세) |
+| `hoe_plate_12.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 12/13, 가로 | 블로그 음식 상세컷 · 블로그 본문 음식 컷 |
+| `hoe_plate_13.jpg` | 회 접시, 자연산 회를 담아낸 한 접시 — 13/13, 가로 | 블로그 음식 상세컷 · 릴스 스틸 |
+| `jeon_01.jpg` | 해물전, 부침개 한 접시 — 1/3, 가로 | 사이드 메뉴 소개 · 카페 4번 컷(마무리) |
+| `jeon_02.jpg` | 해물전, 부침개 한 접시 — 2/3, 가로 | 사이드 메뉴 소개 · 카페 3번 컷(음식 상세) |
+| `jeon_03.jpg` | 해물전, 부침개 한 접시 — 3/3, 가로 | 사이드 메뉴 소개 · 블로그 본문 음식 컷 |
+| `jeonbokjuk_01.jpg` | 전복죽, 전복과 참기름을 올린 죽 — 1/3, 세로 | 사이드 메뉴 소개 · 릴스 스틸 |
+| `jeonbokjuk_02.jpg` | 전복죽, 전복과 참기름을 올린 죽 — 2/3, 세로 | 사이드 메뉴 소개 · 카페 4번 컷(마무리) |
+| `jeonbokjuk_03.jpg` | 전복죽, 전복과 참기름을 올린 죽 — 3/3, 가로 | 사이드 메뉴 소개 · 카페 3번 컷(음식 상세) |
+| `maeuntang_01.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 1/8, 가로 | 블로그 음식 상세·마무리 컷 · 블로그 본문 음식 컷 |
+| `maeuntang_02.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 2/8, 가로 | 블로그 음식 상세·마무리 컷 · 릴스 스틸 |
+| `maeuntang_03.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 3/8, 세로 | 블로그 음식 상세·마무리 컷 · 카페 4번 컷(마무리) |
+| `maeuntang_04.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 4/8, 세로 | 블로그 음식 상세·마무리 컷 · 카페 3번 컷(음식 상세) |
+| `maeuntang_05.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 5/8, 가로 | 블로그 음식 상세·마무리 컷 · 블로그 본문 음식 컷 |
+| `maeuntang_06.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 6/8, 세로 | 블로그 음식 상세·마무리 컷 · 릴스 스틸 |
+| `maeuntang_07.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 7/8, 세로 | 블로그 음식 상세·마무리 컷 · 카페 4번 컷(마무리) |
+| `maeuntang_08.jpg` | 매운탕, 회 뜨고 남은 생선으로 끓여낸 뚝배기 — 8/8, 세로 | 블로그 음식 상세·마무리 컷 · 카페 3번 컷(음식 상세) |
+| `modumhoe_01.jpg` | 자연산 모둠회, 여러 가지 회를 한 접시에 — 1/6, 세로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `modumhoe_02.jpg` | 자연산 모둠회, 여러 가지 회를 한 접시에 — 2/6, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `modumhoe_03.jpg` | 자연산 모둠회, 여러 가지 회를 한 접시에 — 3/6, 세로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `modumhoe_04.jpg` | 자연산 모둠회, 여러 가지 회를 한 접시에 — 4/6, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `modumhoe_05.jpg` | 자연산 모둠회, 여러 가지 회를 한 접시에 — 5/6, 가로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `modumhoe_06.jpg` | 자연산 모둠회, 여러 가지 회를 한 접시에 — 6/6, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `mulhoe_01.jpg` | 물회, 살얼음 육수에 회와 채소를 담은 그릇 — 1/6, 가로 | 블로그 물회 글 상세컷 · 카페 4번 컷(마무리) |
+| `mulhoe_02.jpg` | 물회, 살얼음 육수에 회와 채소를 담은 그릇 — 2/6, 세로 | 블로그 물회 글 상세컷 · 카페 3번 컷(음식 상세) |
+| `mulhoe_03.jpg` | 물회, 살얼음 육수에 회와 채소를 담은 그릇 — 3/6, 세로 | 블로그 물회 글 상세컷 · 블로그 본문 음식 컷 |
+| `mulhoe_04.jpg` | 물회, 살얼음 육수에 회와 채소를 담은 그릇 — 4/6, 가로 | 블로그 물회 글 상세컷 · 릴스 스틸 |
+| `mulhoe_05.jpg` | 물회, 살얼음 육수에 회와 채소를 담은 그릇 — 5/6, 가로 | 블로그 물회 글 상세컷 · 카페 4번 컷(마무리) |
+| `mulhoe_06.jpg` | 물회, 살얼음 육수에 회와 채소를 담은 그릇 — 6/6, 가로 | 블로그 물회 글 상세컷 · 카페 3번 컷(음식 상세) |
+| `mulhoe_bibim_01.jpg` | 비빔 물회, 고추장 양념으로 비빈 그릇 — 1/2, 세로 | 블로그 물회 글 상세컷 · 블로그 본문 음식 컷 |
+| `mulhoe_bibim_02.jpg` | 비빔 물회, 고추장 양념으로 비빈 그릇 — 2/2, 세로 | 블로그 물회 글 상세컷 · 릴스 스틸 |
+| `mulhoe_noodle_01.jpg` | 물회 소면, 육수에 소면을 말아낸 컷 — 1/3, 세로 | 블로그 물회 글 상세컷 · 카페 4번 컷(마무리) |
+| `mulhoe_noodle_02.jpg` | 물회 소면, 육수에 소면을 말아낸 컷 — 2/3, 가로 | 블로그 물회 글 상세컷 · 카페 3번 컷(음식 상세) |
+| `mulhoe_noodle_03.jpg` | 물회 소면, 육수에 소면을 말아낸 컷 — 3/3, 가로 | 블로그 물회 글 상세컷 · 블로그 본문 음식 컷 |
+| `sauce_01.jpg` | 양념·소스, 조리 중 양념을 붓는 컷 — 1/2, 세로 | 조리 과정·재료 소개 · 릴스 스틸 |
+| `sauce_02.jpg` | 양념·소스, 조리 중 양념을 붓는 컷 — 2/2, 세로 | 조리 과정·재료 소개 · 카페 4번 컷(마무리) |
+| `table_set_01.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 1/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_02.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 2/34, 가로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_03.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 3/34, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_04.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 4/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_05.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 5/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_06.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 6/34, 가로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_07.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 7/34, 세로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_08.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 8/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_09.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 9/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_10.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 10/34, 세로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_11.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 11/34, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_12.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 12/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_13.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 13/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_14.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 14/34, 가로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_15.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 15/34, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_16.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 16/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_17.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 17/34, 세로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_18.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 18/34, 가로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_19.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 19/34, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_20.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 20/34, 세로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_21.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 21/34, 세로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_22.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 22/34, 세로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_23.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 23/34, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_24.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 24/34, 세로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_25.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 25/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_26.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 26/34, 세로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_27.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 27/34, 세로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_28.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 28/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_29.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 29/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_30.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 30/34, 가로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+| `table_set_31.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 31/34, 가로 | 카페 대표컷·블로그 음식 도입 · 릴스 스틸 |
+| `table_set_32.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 32/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 4번 컷(마무리) |
+| `table_set_33.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 33/34, 가로 | 카페 대표컷·블로그 음식 도입 · 카페 3번 컷(음식 상세) |
+| `table_set_34.jpg` | 회 상차림, 회와 반찬을 한 상에 차린 전경 — 34/34, 가로 | 카페 대표컷·블로그 음식 도입 · 블로그 본문 음식 컷 |
+
+## interior/ — 매장 안 (2층 홀·창가·룸·수족관) (21장)
+
+| 파일 | 내용 | 추천 게시 위치 |
+| --- | --- | --- |
+| `aquarium_01.jpg` | 수족관, 매장 안 활어 수조 — 1/2, 가로 | 카페 3번째 컷·재료 신선도 · 카페 2번 컷(인테리어) |
+| `aquarium_02.jpg` | 수족관, 매장 안 활어 수조 — 2/2, 가로 | 카페 3번째 컷·재료 신선도 · 블로그 인테리어 문단 |
+| `hall_01.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 1/12, 가로 | 인테리어 소개(카페 2번째 컷) · 릴스 스틸 |
+| `hall_02.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 2/12, 가로 | 인테리어 소개(카페 2번째 컷) · 카페 2번 컷(인테리어) |
+| `hall_03.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 3/12, 가로 | 인테리어 소개(카페 2번째 컷) · 블로그 인테리어 문단 |
+| `hall_04.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 4/12, 가로 | 인테리어 소개(카페 2번째 컷) · 릴스 스틸 |
+| `hall_05.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 5/12, 가로 | 인테리어 소개(카페 2번째 컷) · 카페 2번 컷(인테리어) |
+| `hall_06.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 6/12, 세로 | 인테리어 소개(카페 2번째 컷) · 블로그 인테리어 문단 |
+| `hall_07.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 7/12, 가로 | 인테리어 소개(카페 2번째 컷) · 릴스 스틸 |
+| `hall_08.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 8/12, 가로 | 인테리어 소개(카페 2번째 컷) · 카페 2번 컷(인테리어) |
+| `hall_09.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 9/12, 가로 | 인테리어 소개(카페 2번째 컷) · 블로그 인테리어 문단 |
+| `hall_10.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 10/12, 가로 | 인테리어 소개(카페 2번째 컷) · 릴스 스틸 |
+| `hall_11.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 11/12, 가로 | 인테리어 소개(카페 2번째 컷) · 카페 2번 컷(인테리어) |
+| `hall_12.jpg` | 2층 홀, 테이블과 통창이 보이는 매장 안 — 12/12, 가로 | 인테리어 소개(카페 2번째 컷) · 블로그 인테리어 문단 |
+| `room_01.jpg` | 룸, 단체 손님을 위한 별실 상차림 — 1/3, 가로 | 단체·룸 소개 · 릴스 스틸 |
+| `room_02.jpg` | 룸, 단체 손님을 위한 별실 상차림 — 2/3, 세로 | 단체·룸 소개 · 카페 2번 컷(인테리어) |
+| `room_03.jpg` | 룸, 단체 손님을 위한 별실 상차림 — 3/3, 세로 | 단체·룸 소개 · 블로그 인테리어 문단 |
+| `window_seat_01.jpg` | 창가 자리, 창밖 영일대 바다가 보이는 테이블 — 1/3, 가로 | 창가 자리 소개 · 릴스 스틸 |
+| `window_seat_02.jpg` | 창가 자리, 창밖 영일대 바다가 보이는 테이블 — 2/3, 가로 | 창가 자리 소개 · 카페 2번 컷(인테리어) |
+| `window_seat_03.jpg` | 창가 자리, 창밖 영일대 바다가 보이는 테이블 — 3/3, 가로 | 창가 자리 소개 · 블로그 인테리어 문단 |
+| `xmas_tree_01.jpg` | 크리스마스 트리, 12월 매장 장식 — 가로 | 12월 시즌 인사 글 · 릴스 스틸 |
+
+## exterior/ — 가게 밖 (외관·간판·주차) (5장)
+
+| 파일 | 내용 | 추천 게시 위치 |
+| --- | --- | --- |
+| `facade_01.jpg` | 가게 외관, 영일대횟집 건물 정면 — 1/2, 가로 | 카페·블로그 도입컷 · 카페 1번 컷(도입) |
+| `facade_02.jpg` | 가게 외관, 영일대횟집 건물 정면 — 2/2, 가로 | 카페·블로그 도입컷 · 블로그 도입 컷 |
+| `facade_night_01.jpg` | 야간 외관, 불 켜진 가게 앞 — 가로 | 야간 방문 안내 · 지도·오시는 길 글 |
+| `parking_01.jpg` | 주차, 가게 앞 주차 공간 — 세로 | 오시는 길 글 · 카페 1번 컷(도입) |
+| `sign_01.jpg` | 간판, 도로에서 본 영일대횟집 표지 — 가로 | 길찾기·오시는 길 글 · 블로그 도입 컷 |
+
+## pohang/ — 포항 풍경 (영일대·스페이스워크·죽도시장 등) (60장)
+
+| 파일 | 내용 | 추천 게시 위치 |
+| --- | --- | --- |
+| `coast_walk_01.jpg` | 해안 산책로, 영일대 인근 바닷가 길 — 1/2, 가로 | 포항 여행 글 · 블로그 포항 여행 도입 |
+| `coast_walk_02.jpg` | 해안 산책로, 영일대 인근 바닷가 길 — 2/2, 가로 | 포항 여행 글 · 카페 1번 컷(도입) |
+| `guryongpo_01.jpg` | 구룡포, 근대문화역사거리 — 1/4, 가로 | 포항 여행 글 · 릴스 스틸 |
+| `guryongpo_official_01.jpg` | 구룡포 근대문화역사거리 (한국관광공사 공공누리, 출처 표시 필요) — 2/4, 가로 | 블로그 마무리 |
+| `guryongpo_official_02.jpg` | 구룡포 근대문화역사거리 (한국관광공사 공공누리, 출처 표시 필요) — 3/4, 가로 | 블로그 포항 여행 도입 |
+| `guryongpo_official_03.jpg` | 구룡포 근대문화역사거리 (한국관광공사 공공누리, 출처 표시 필요) — 4/4, 가로 | 카페 1번 컷(도입) |
+| `hwanho_garden_01.jpg` | 환호공원 식물원, 온실 정원 — 1/4, 가로 | 포항 여행 글 · 릴스 스틸 |
+| `hwanho_garden_02.jpg` | 환호공원 식물원, 온실 정원 — 2/4, 가로 | 포항 여행 글 · 블로그 마무리 |
+| `hwanho_garden_official_01.jpg` | 환호공원식물원 (한국관광공사 공공누리, 출처 표시 필요) — 3/4, 가로 | 블로그 포항 여행 도입 |
+| `hwanho_garden_official_02.jpg` | 환호공원식물원 (한국관광공사 공공누리, 출처 표시 필요) — 4/4, 가로 | 카페 1번 컷(도입) |
+| `igari_official_01.jpg` | 이가리 닻 전망대 (한국관광공사 공공누리, 출처 표시 필요) — 1/5, 가로 | 릴스 스틸 |
+| `igari_official_02.jpg` | 이가리 닻 전망대 (한국관광공사 공공누리, 출처 표시 필요) — 2/5, 세로 | 블로그 마무리 |
+| `igari_official_03.jpg` | 이가리 닻 전망대 (한국관광공사 공공누리, 출처 표시 필요) — 3/5, 가로 | 블로그 포항 여행 도입 |
+| `igari_official_04.jpg` | 이가리 닻 전망대 (한국관광공사 공공누리, 출처 표시 필요) — 4/5, 가로 | 카페 1번 컷(도입) |
+| `igari_official_05.jpg` | 이가리 닻 전망대 (한국관광공사 공공누리, 출처 표시 필요) — 5/5, 가로 | 릴스 스틸 |
+| `jukdo_market_01.jpg` | 죽도시장, 시장 안 회·건어물 풍경 — 1/5, 가로 | 포항 여행 글 · 블로그 마무리 |
+| `jukdo_market_02.jpg` | 죽도시장, 시장 안 회·건어물 풍경 — 2/5, 가로 | 포항 여행 글 · 블로그 포항 여행 도입 |
+| `jukdo_market_03.jpg` | 죽도시장, 시장 안 회·건어물 풍경 — 3/5, 가로 | 포항 여행 글 · 카페 1번 컷(도입) |
+| `jukdo_market_official_01.jpg` | 포항 죽도시장 (한국관광공사 공공누리, 출처 표시 필요) — 4/5, 가로 | 릴스 스틸 |
+| `jukdo_market_official_02.jpg` | 포항 죽도시장 (한국관광공사 공공누리, 출처 표시 필요) — 5/5, 가로 | 블로그 마무리 |
+| `night_view_01.jpg` | 야경, 영일대 일대의 밤 풍경 — 1/3, 가로 | 야경 글·릴스 스틸 · 블로그 포항 여행 도입 |
+| `night_view_02.jpg` | 야경, 영일대 일대의 밤 풍경 — 2/3, 가로 | 야경 글·릴스 스틸 · 카페 1번 컷(도입) |
+| `night_view_03.jpg` | 야경, 영일대 일대의 밤 풍경 — 3/3, 가로 | 야경 글·릴스 스틸 · 릴스 스틸 |
+| `songdo_official_01.jpg` | 송도해수욕장(송도해변) (한국관광공사 공공누리, 출처 표시 필요) — 1/2, 가로 | 블로그 마무리 |
+| `songdo_official_02.jpg` | 송도해수욕장(송도해변) (한국관광공사 공공누리, 출처 표시 필요) — 2/2, 가로 | 블로그 포항 여행 도입 |
+| `spacewalk_01.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 1/11, 가로 | 포항 여행 글·릴스 스틸 · 카페 1번 컷(도입) |
+| `spacewalk_02.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 2/11, 세로 | 포항 여행 글·릴스 스틸 · 릴스 스틸 |
+| `spacewalk_03.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 3/11, 세로 | 포항 여행 글·릴스 스틸 · 블로그 마무리 |
+| `spacewalk_04.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 4/11, 세로 | 포항 여행 글·릴스 스틸 · 블로그 포항 여행 도입 |
+| `spacewalk_05.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 5/11, 가로 | 포항 여행 글·릴스 스틸 · 카페 1번 컷(도입) |
+| `spacewalk_06.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 6/11, 가로 | 포항 여행 글·릴스 스틸 · 릴스 스틸 |
+| `spacewalk_07.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 7/11, 가로 | 포항 여행 글·릴스 스틸 · 블로그 마무리 |
+| `spacewalk_08.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 8/11, 가로 | 포항 여행 글·릴스 스틸 · 블로그 포항 여행 도입 |
+| `spacewalk_09.jpg` | 스페이스워크, 환호공원의 철골 구조물 — 9/11, 가로 | 포항 여행 글·릴스 스틸 · 카페 1번 컷(도입) |
+| `spacewalk_official_01.jpg` | 환호공원 (한국관광공사 공공누리, 출처 표시 필요) — 10/11, 가로 | 릴스 스틸 |
+| `spacewalk_official_02.jpg` | Pohang Space Walk (한국관광공사 공공누리, 출처 표시 필요) — 11/11, 가로 | 블로그 마무리 |
+| `sunset_01.jpg` | 노을, 영일대 바다로 지는 해 — 1/4, 가로 | 포항 여행 글 마무리 컷 · 블로그 포항 여행 도입 |
+| `sunset_02.jpg` | 노을, 영일대 바다로 지는 해 — 2/4, 세로 | 포항 여행 글 마무리 컷 · 카페 1번 컷(도입) |
+| `sunset_03.jpg` | 노을, 영일대 바다로 지는 해 — 3/4, 가로 | 포항 여행 글 마무리 컷 · 릴스 스틸 |
+| `sunset_04.jpg` | 노을, 영일대 바다로 지는 해 — 4/4, 가로 | 포항 여행 글 마무리 컷 · 블로그 마무리 |
+| `yeongildae_beach_01.jpg` | 영일대해수욕장, 백사장과 바다 — 1/7, 가로 | 포항 여행 글 도입컷 · 블로그 포항 여행 도입 |
+| `yeongildae_beach_02.jpg` | 영일대해수욕장, 백사장과 바다 — 2/7, 가로 | 포항 여행 글 도입컷 · 카페 1번 컷(도입) |
+| `yeongildae_beach_03.jpg` | 영일대해수욕장, 백사장과 바다 — 3/7, 가로 | 포항 여행 글 도입컷 · 릴스 스틸 |
+| `yeongildae_beach_04.jpg` | 영일대해수욕장, 백사장과 바다 — 4/7, 가로 | 포항 여행 글 도입컷 · 블로그 마무리 |
+| `yeongildae_beach_official_01.jpg` | 영일대해수욕장 (한국관광공사 공공누리, 출처 표시 필요) — 5/7, 가로 | 블로그 포항 여행 도입 |
+| `yeongildae_beach_official_02.jpg` | 영일대해수욕장 (한국관광공사 공공누리, 출처 표시 필요) — 6/7, 가로 | 카페 1번 컷(도입) |
+| `yeongildae_beach_official_03.jpg` | 포항 해상스카이워크 (한국관광공사 공공누리, 출처 표시 필요) — 7/7, 가로 | 릴스 스틸 |
+| `yeongildae_street_01.jpg` | 영일대 거리, 해수욕장 앞 도로 풍경 — 1/7, 가로 | 찾아오는 길·주변 소개 · 블로그 마무리 |
+| `yeongildae_street_02.jpg` | 영일대 거리, 해수욕장 앞 도로 풍경 — 2/7, 가로 | 찾아오는 길·주변 소개 · 블로그 포항 여행 도입 |
+| `yeongildae_street_03.jpg` | 영일대 거리, 해수욕장 앞 도로 풍경 — 3/7, 가로 | 찾아오는 길·주변 소개 · 카페 1번 컷(도입) |
+| `yeongildae_street_04.jpg` | 영일대 거리, 해수욕장 앞 도로 풍경 — 4/7, 가로 | 찾아오는 길·주변 소개 · 릴스 스틸 |
+| `yeongildae_street_05.jpg` | 영일대 거리, 해수욕장 앞 도로 풍경 — 5/7, 가로 | 찾아오는 길·주변 소개 · 블로그 마무리 |
+| `yeongildae_street_06.jpg` | 영일대 거리, 해수욕장 앞 도로 풍경 — 6/7, 가로 | 찾아오는 길·주변 소개 · 블로그 포항 여행 도입 |
+| `yeongildae_street_07.jpg` | 영일대 거리, 해수욕장 앞 도로 풍경 — 7/7, 세로 | 찾아오는 길·주변 소개 · 카페 1번 컷(도입) |
+| `yeongildae_view_01.jpg` | 영일대 바다뷰, 매장 창밖으로 본 바다 — 1/3, 가로 | 오션뷰 소개 · 릴스 스틸 |
+| `yeongildae_view_02.jpg` | 영일대 바다뷰, 매장 창밖으로 본 바다 — 2/3, 가로 | 오션뷰 소개 · 블로그 마무리 |
+| `yeongildae_view_03.jpg` | 영일대 바다뷰, 매장 창밖으로 본 바다 — 3/3, 가로 | 오션뷰 소개 · 블로그 포항 여행 도입 |
+| `yeongiljeong_01.jpg` | 영일정, 누각과 야경 — 1/3, 가로 | 포항 여행 글 · 카페 1번 컷(도입) |
+| `yeongiljeong_02.jpg` | 영일정, 누각과 야경 — 2/3, 가로 | 포항 여행 글 · 릴스 스틸 |
+| `yeongiljeong_03.jpg` | 영일정, 누각과 야경 — 3/3, 가로 | 포항 여행 글 · 블로그 마무리 |
