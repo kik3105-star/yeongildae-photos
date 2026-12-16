@@ -9,7 +9,7 @@
 1. **kik3105** 블로그 발행 (1편)
 2. **kig3105** 서이추 + 블로그 발행 (1편)
 3. **kik7889** 서이추 + 블로그 발행 (1편)
-4. **네이버 카페 4곳** 게시 — 포항맘 · 경주맘 · 대구맘 · 울산맘 각 1편
+4. **네이버 카페 4곳** 게시 — 포항 맛집 카페 · 조선의 맛집 · 맛집 뷰티 캠핑 취미 · 조선의 핫플 각 1편
 
 ---
 
@@ -343,7 +343,7 @@ https://naver.me/F5sws4KS
 
 ---
 
-## 4️⃣ 네이버 카페 4곳 게시 (포항맘 · 경주맘 · 대구맘 · 울산맘)
+## 4️⃣ 네이버 카페 4곳 게시 (포항 맛집 카페 · 조선의 맛집 · 맛집 뷰티 캠핑 취미 · 조선의 핫플)
 
 지금 로그인된 네이버 계정으로 가입된 네이버 카페 4곳에 순서대로 정보성 글 1편씩 올려 줘.
 - 카페 4곳은 **각각 다른 주제·다른 사진**이니 섞지 말 것.
@@ -352,7 +352,7 @@ https://naver.me/F5sws4KS
 - 쓰지 말아야 할 표현·정본 정보·태그 규칙은 위 **공통 규칙**과 같음. 태그는 각 글 끝에 적힌 그대로 붙일 것.
 - 게시 전 카페별 규칙(상업 글 허용 여부)을 확인하고, 문제가 있으면 지어내지 말고 바로 알려 줄 것.
 
-### 4-1. 포항맘 — 죽도시장 장 보고 저녁 (batch2/04 · 3장)
+### 4-1. 포항 맛집 카페 — 죽도시장 장 보고 저녁 (batch2/04 · 3장)
 
 - [사진 1]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/04_kig3105_jukdo_parking_free/02.jpg
 - [사진 2]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/04_kig3105_jukdo_parking_free/01.jpg
@@ -398,7 +398,7 @@ https://naver.me/F5sws4KS
 #포항맛집 #포항영일대맛집 #영일대횟집 #죽도시장 #두무치공영주차장 #포항주차편한맛집 #포항모둠회 #포항대방어 #포항겨울여행 #두호동맛집
 ```
 
-### 4-2. 경주맘 — 겨울 대방어회·매운탕 (batch2/03 · 3장)
+### 4-2. 조선의 맛집 — 겨울 대방어회·매운탕 (batch2/03 · 3장)
 
 - [사진 1]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/03_kig3105_daebangeo_maeuntang/01.jpg
 - [사진 2]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/03_kig3105_daebangeo_maeuntang/02.jpg
@@ -443,7 +443,7 @@ https://naver.me/F5sws4KS
 #포항맛집 #포항영일대맛집 #영일대횟집 #포항대방어 #포항매운탕 #포항모둠회 #포항겨울여행 #경주근교여행 #포항당일치기 #영일대해수욕장맛집
 ```
 
-### 4-3. 대구맘 — 연말 모임·6~12명 룸·최대 60명 단체석 (batch2/02 · 3장)
+### 4-3. 맛집 뷰티 캠핑 취미 — 연말 모임·6~12명 룸·최대 60명 단체석 (batch2/02 · 3장)
 
 - [사진 1]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/02_kik3105_yearend_room60/01.jpg
 - [사진 2]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/02_kik3105_yearend_room60/04.jpg
@@ -489,7 +489,7 @@ https://naver.me/F5sws4KS
 #포항맛집 #포항영일대맛집 #영일대횟집 #포항연말모임 #포항송년회 #포항룸식당 #포항단체석 #포항모둠회 #포항대방어 #포항가족모임
 ```
 
-### 4-4. 울산맘 — 라한호텔 호캉스 후 저녁 (batch2/05 · 3장)
+### 4-4. 조선의 핫플 — 라한호텔 호캉스 후 저녁 (batch2/05 · 3장)
 
 - [사진 1]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/05_kik7889_lahan_hotel_dinner/05.jpg
 - [사진 2]: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/sets_1216/batch2/05_kik7889_lahan_hotel_dinner/04.jpg
@@ -542,4 +542,4 @@ https://naver.me/F5sws4KS
 - 1️⃣ kik3105 블로그: 발행 완료 / 실패(이유·어느 단계에서 멈췄는지)
 - 2️⃣ kig3105 서이추(인원) + 블로그: 발행 완료 / 실패(이유)
 - 3️⃣ kik7889 서이추(인원) + 블로그: 발행 완료 / 실패(이유)
-- 4️⃣ 카페 4곳: 포항맘 / 경주맘 / 대구맘 / 울산맘 각각 완료 여부와 링크
+- 4️⃣ 카페 4곳: 포항 맛집 카페 / 조선의 맛집 / 맛집 뷰티 캠핑 취미 / 조선의 핫플 각각 완료 여부와 링크
