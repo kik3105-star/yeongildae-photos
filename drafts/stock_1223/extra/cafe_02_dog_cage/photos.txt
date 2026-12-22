@@ -1,0 +1,17 @@
+[cafe_02_dog_cage] 포항 반려견 동반 여행 — 케이지 동반·캐리어 보관·단품 메뉴
+원본: work/yeongildae-photos-git/ · 2026-12-23 배정 · 재압축·재보정 없는 원본 사본
+선정: 직접 read_file로 눈으로 확인한 깨끗한 실사 3장 (워터마크·마우스 커서·손글씨 오버레이·오표기 파일 제외)
+
+01.jpg  ←  work/yeongildae-photos-git/exterior/facade_day_01.jpg
+          내용: 낮에 본 영일대횟집 정면 외관 (2층 통유리창·1층 출입구)
+          본문 자리: Q. 반려견 동반 질문 답변 뒤
+
+02.jpg  ←  work/yeongildae-photos-git/interior/hall_01.jpg
+          내용: 2층 홀, 테이블과 통창이 보이는 실내 좌석 (야외 좌석 없음)
+          본문 자리: Q. 회를 못 먹는 사람 메뉴 질문 답변 뒤
+
+03.jpg  ←  work/yeongildae-photos-git/food/jeon_03.jpg
+          내용: 전복 껍데기에 담아 김가루·참깨를 올린 전복 요리 (전복죽 사진 아님 — 본문은 전복죽·가자미구이 단품 안내)
+          본문 자리: Q. 주차·영업시간 질문 답변 뒤
+
+3장 모두 5편 전체에서 중복 0장 · MD5 전부 다름

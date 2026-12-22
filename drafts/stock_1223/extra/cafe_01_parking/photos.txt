@@ -1,0 +1,17 @@
+[cafe_01_parking] 포항 영일대해수욕장 주말 주차 — 두무치 공영주차장 무료·도보 1분, 2층 오션뷰
+원본: work/yeongildae-photos-git/ · 2026-12-23 배정 · 재압축·재보정 없는 원본 사본
+선정: 직접 read_file로 눈으로 확인한 깨끗한 실사 3장 (워터마크·마우스 커서·손글씨 오버레이·오표기 파일 제외)
+
+01.jpg  ←  work/yeongildae-photos-git/exterior/sign_01.jpg
+          내용: 해안로에서 본 영일대횟집 표지와 도로·영일대해변 (가게 앞 주차 공간 포함)
+          본문 자리: Q. 주말 주차 질문 답변 뒤
+
+02.jpg  ←  work/yeongildae-photos-git/exterior/parking_01.jpg
+          내용: 영일대횟집 건물 외관과 가게 앞 도로변 주차 공간 (낮)
+          본문 자리: Q. 주차장 위치·도보 1분 질문 답변 뒤
+
+03.jpg  ←  work/yeongildae-photos-git/interior/window_seat_01.jpg
+          내용: 2층 창가 자리에서 본 영일대해수욕장과 해안로 (비 오는 날 오션뷰)
+          본문 자리: Q. 바다 산책·영업시간 질문 뒤
+
+3장 모두 5편 전체에서 중복 0장 · MD5 전부 다름

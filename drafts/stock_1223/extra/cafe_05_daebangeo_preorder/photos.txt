@@ -1,0 +1,17 @@
+[cafe_05_daebangeo_preorder] 겨울 대방어 사전 주문 — 2인 110,000원·3인 160,000원·4인 210,000원
+원본: work/yeongildae-photos-git/ · 2026-12-23 배정 · 재압축·재보정 없는 원본 사본
+선정: 직접 read_file로 눈으로 확인한 깨끗한 실사 3장 (워터마크·마우스 커서·손글씨 오버레이·오표기 파일 제외)
+
+01.jpg  ←  work/yeongildae-photos-git/food/daebangeo_02.jpg
+          내용: 겨울 대방어회, 금가루를 올린 선홍빛 대방어 회 접시
+          본문 자리: Q. 사전 주문 방법 질문 답변 뒤
+
+02.jpg  ←  work/yeongildae-photos-git/interior/hall_11.jpg
+          내용: 2층 오션뷰 창가 자리, 창밖으로 영일대해수욕장과 해안로
+          본문 자리: Q. 영업시간·연말 영업 질문 답변 뒤
+
+03.jpg  ←  work/yeongildae-photos-git/food/modumhoe_03.jpg
+          내용: 자연산 위주 모둠회, 참가자미를 중심으로 겹겹이 담은 회 접시
+          본문 자리: Q. 같이 먹을 메뉴 질문 답변 뒤
+
+3장 모두 5편 전체에서 중복 0장 · MD5 전부 다름

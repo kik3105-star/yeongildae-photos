@@ -1,0 +1,35 @@
+[set3_kik7889 · kik7889] 울릉도 배편(영일만항 차 17~19분, 7.9km) 전후 — 캐리어 보관·무료 주차·대게 스페셜
+원본: work/yeongildae-photos-git/INDEX.md 기준 · 2026-12-23 배정 · 재압축·재보정 없는 원본 사본
+복사본: 01.jpg~07.jpg · 썸네일: thumb_4cut.jpg (1080×1080, Jua 알약 배지 영일대횟집, 배지색 틸 #0D6E7C)
+선정: 직접 눈으로 확인한 깨끗한 실사만 — 워터마크(Galaxy S24 Ultra)·마우스 커서·jeonbokjuk_01~03 오표기 파일 제외
+
+01.jpg  ←  work/yeongildae-photos-git/exterior/sign_01.jpg
+          내용: 해안로에서 본 영일대횟집 표지
+          본문 자리: 도입 (소제목 1 앞)  |  썸네일 4컷: ·
+
+02.jpg  ←  work/yeongildae-photos-git/exterior/parking_01.jpg
+          내용: 영일대횟집 건물 외관과 가게 앞 주차 공간
+          본문 자리: [소제목] 1 뒤  |  썸네일 4컷: ● 우하
+
+03.jpg  ←  work/yeongildae-photos-git/interior/hall_07.jpg
+          내용: 2층 홀, 테이블과 통창이 보이는 매장 안
+          본문 자리: [소제목] 2 뒤  |  썸네일 4컷: ● 좌하
+
+04.jpg  ←  work/yeongildae-photos-git/interior/aquarium_01.jpg
+          내용: 매장 안 활어 수조, 그날 들어온 활어가 담긴 수조
+          본문 자리: [소제목] 2 뒤  |  썸네일 4컷: ·
+
+05.jpg  ←  work/yeongildae-photos-git/food/daegae_07.jpg
+          내용: 박달대게 한 접시, 다리를 정갈하게 펼친 대게 상차림
+          본문 자리: [소제목] 3 뒤  |  썸네일 4컷: ● 좌상
+
+06.jpg  ←  work/yeongildae-photos-git/food/daegae_08.jpg
+          내용: 박달대게 다리 클로즈업, 살이 꽉 찬 대게살
+          본문 자리: [소제목] 3 뒤  |  썸네일 4컷: ·
+
+07.jpg  ←  work/yeongildae-photos-git/food/table_set_28.jpg
+          내용: 대게 스페셜 한 상, 박달대게와 모둠회·물회·구이·반찬
+          본문 자리: [소제목] 4 뒤  |  썸네일 4컷: ● 우상
+
+썸네일 4컷 (좌상→우상→좌하→우하): 05(좌상) · 07(우상) · 03(좌하) · 02(우하)
+사진 7장 모두 세트 간 중복 없음(3세트 21장) · MD5 전부 다름

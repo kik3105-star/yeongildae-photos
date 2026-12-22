@@ -1,0 +1,17 @@
+[cafe_03_corkage] 연말 모임·송년회 콜키지 — 주종·병 수 무관 성인 1인당 5,000원
+원본: work/yeongildae-photos-git/ · 2026-12-23 배정 · 재압축·재보정 없는 원본 사본
+선정: 직접 read_file로 눈으로 확인한 깨끗한 실사 3장 (워터마크·마우스 커서·손글씨 오버레이·오표기 파일 제외)
+
+01.jpg  ←  work/yeongildae-photos-git/interior/room_02.jpg
+          내용: 6~12명 단독 룸, 긴 테이블에 회와 반찬을 차린 모임 상
+          본문 자리: Q. 콜키지 요금 질문 답변 뒤
+
+02.jpg  ←  work/yeongildae-photos-git/food/daegae_01.jpg
+          내용: 박달대게 한 접시, 다리를 정갈하게 펼친 대게 상차림
+          본문 자리: Q. 모임 메뉴 질문 답변 뒤
+
+03.jpg  ←  work/yeongildae-photos-git/food/table_set_22.jpg
+          내용: 물회 소면·전골·반찬을 한 상에 차린 단체 식사 상차림
+          본문 자리: Q. 영업시간·주차 질문 답변 뒤
+
+3장 모두 5편 전체에서 중복 0장 · MD5 전부 다름

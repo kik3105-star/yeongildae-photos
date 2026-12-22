@@ -1,0 +1,17 @@
+[cafe_04_kids_cooked] 회 못 먹는 아이·부모님과 포항 횟집 가기 — 전복죽·가자미구이 단품, 대게 스페셜
+원본: work/yeongildae-photos-git/ · 2026-12-23 배정 · 재압축·재보정 없는 원본 사본
+선정: 직접 read_file로 눈으로 확인한 깨끗한 실사 3장 (워터마크·마우스 커서·손글씨 오버레이·오표기 파일 제외)
+
+01.jpg  ←  work/yeongildae-photos-git/interior/hall_12.jpg
+          내용: 2층 홀, 통창 너머 영일대 바다가 보이는 밝은 자리
+          본문 자리: Q. 아이가 먹을 메뉴 질문 답변 뒤
+
+02.jpg  ←  work/yeongildae-photos-git/food/table_set_14.jpg
+          내용: 회 상차림과 가자미구이(왼쪽 흰 접시) — 회를 못 먹는 분께 나가는 구이
+          본문 자리: Q. 부모님 메뉴 질문 답변 뒤
+
+03.jpg  ←  work/yeongildae-photos-git/food/maeuntang_08.jpg
+          내용: 뚝배기 매운탕, 국자로 건진 생선살과 채소
+          본문 자리: Q. 좌석·주차 질문 답변 뒤
+
+3장 모두 5편 전체에서 중복 0장 · MD5 전부 다름
