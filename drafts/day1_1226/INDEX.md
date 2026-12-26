@@ -2,7 +2,7 @@
 
 `day1_1226` 계정용 **나머지 5편**(카페 3 + 블로그 2)입니다. 같은 날 먼저 올린 `kik3105` 블로그 1편·카페 1편은 `drafts/kik3105_1226/INDEX.md`에 따로 정리되어 있습니다.
 
-- 같은 날 먼저 올린 2편(`kik3105_1226`): https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/kik3105_1226/INDEX.md
+- 같은 날 먼저 올린 2편(`kik3105_1226`) — GitHub: https://github.com/kik3105-star/yeongildae-photos/blob/main/drafts/kik3105_1226/INDEX.md · raw: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/kik3105_1226/INDEX.md
 - 실사 **29장**(카페 5×3 + 블로그 7×2) + 4컷 콜라주 썸네일 **5장** — 사진·썸네일 MD5 **34개 전부 다름**
 - `kik3105_1226`의 12장·최근 발행(2026-12-24~12-26: `sets_1224`·`sets_1225`·`pub_1224`·`pub_1225`·`news_1224`·`news_1225`·`news_1226`)과 **사진 중복 0장** → Day 1 전체 7편(41장) 서로 다른 실사
 - 금지어 **0건** · 정본 누락 **0건** · 제목 `맛집` 포함 · 제목 전수 대조(기존 445건 + 같은 날 2편) **중복 0건** · 금지 사진(커서·워터마크·금박·출처 표시 필요) **0장**
