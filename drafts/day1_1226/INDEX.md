@@ -11,14 +11,14 @@
 
 | # | 세트 | 대상 | 제목 (1안) | 사진 | 태그 | 글자 수(공백 제외) | 썸네일 배지 / 색 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `kik3105_cafe2/` | 카페 kik3105 | 포항 핫플 맛집, 스페이스워크 인생샷 찍고 영일대 바다 앞 겨울 저녁 | 5장 `01.jpg`~`05.jpg` | 해시태그 16개 | 2,090자 | `포항 핫플 맛집 / 영일대횟집` (번트오렌지 `#C2410C`) |
-| 2 | `kik3105_cafe3/` | 카페 kik3105 | 영일대 야경 맛집, 해상누각 불빛 아래 2층 창가에서 먹는 저녁 한 상 | 5장 `01.jpg`~`05.jpg` | 해시태그 16개 | 1,937자 | `영일대 야경 맛집 / 영일대횟집` (딥퍼플 `#5B21B6`) |
-| 3 | `kik3105_cafe4/` | 카페 kik3105 | 초등 아이랑 가는 포항 맛집, 가자미구이 한 마리 5,000원과 전복죽 | 5장 `01.jpg`~`05.jpg` | 해시태그 16개 | 1,905자 | `아이 동반 맛집 / 영일대횟집` (포레스트그린 `#166534`) |
-| 4 | `kig3105_blog/` | 블로그 kig3105 | 포항 해맞이 맛집, 1월 1일 영일대 해상누각 산책 뒤 오전 10시 30분 점심 | 7장 `01.jpg`~`07.jpg` | 태그 10개 | 1,870자 | `1월 1일 해맞이 맛집 / 영일대횟집` (로열블루 `#1E40AF`) |
-| 5 | `kik7889_blog/` | 블로그 kik7889 | 부모님 칠순 잔치 포항 맛집, 영일대횟집 6~12명 룸에서 차리는 가족 저녁 | 7장 `01.jpg`~`07.jpg` | 태그 10개 | 1,813자 | `부모님 칠순 맛집 / 영일대횟집` (딥베리 `#9D174D`) |
+| 1 | `kik3105_cafe2/` | 카페 kik3105 | 포항 핫플 맛집, 스페이스워크 인생샷 찍고 영일대 바다 앞 겨울 저녁 | 5장 `01.jpg`~`05.jpg` | 해시태그 16개 | 1,997자 | `포항 핫플 맛집 / 영일대횟집` (번트오렌지 `#C2410C`) |
+| 2 | `kik3105_cafe3/` | 카페 kik3105 | 영일대 야경 맛집, 해상누각 불빛 아래 2층 창가에서 먹는 저녁 한 상 | 5장 `01.jpg`~`05.jpg` | 해시태그 16개 | 1,846자 | `영일대 야경 맛집 / 영일대횟집` (딥퍼플 `#5B21B6`) |
+| 3 | `kik3105_cafe4/` | 카페 kik3105 | 초등 아이랑 가는 포항 맛집, 가자미구이 한 마리 5,000원과 전복죽 | 5장 `01.jpg`~`05.jpg` | 해시태그 16개 | 1,822자 | `아이 동반 맛집 / 영일대횟집` (포레스트그린 `#166534`) |
+| 4 | `kig3105_blog/` | 블로그 kig3105 | 포항 해맞이 맛집, 1월 1일 영일대 해상누각 산책 뒤 오전 10시 30분 점심 | 7장 `01.jpg`~`07.jpg` | 태그 10개 | 1,831자 | `1월 1일 해맞이 맛집 / 영일대횟집` (로열블루 `#1E40AF`) |
+| 5 | `kik7889_blog/` | 블로그 kik7889 | 부모님 칠순 잔치 포항 맛집, 영일대횟집 6~12명 룸에서 차리는 가족 저녁 | 7장 `01.jpg`~`07.jpg` | 태그 10개 | 1,761자 | `부모님 칠순 맛집 / 영일대횟집` (딥베리 `#9D174D`) |
 
-- 원고 형식: 제목 + 본문 한 코드 블록, `[썸네일]` · `[인용구]`(블로그만) · `[소제목]` · `[사진 N]` · `[장소 카드]` 자리 표시.
-- **형광펜 포인트**(스마트에디터 배경색): 각 글 본문 `(형광펜: 색)` 표시 + `post.md` 아래 표에 정리. **5편 모두 5곳**.
+- 원고 형식: 제목 + 본문 한 코드 블록, `[썸네일]` · `[인용구]`(블로그만) · `[소제목]` · `[사진 N]` · `[장소 카드]` 자리 표시. 문단은 1~2문장마다 빈 줄(엔터 2번), 가격은 한 줄씩.
+- **형광펜 미사용(모바일 가독성 우선)**: 배경색 강조 없이 문단 사이 빈 줄로 시원하게 읽도록 정리. 5편 모두 적용.
 - 카페 3편: **전체공개**, **외부 링크 카드 없음**(URL은 글자만), `[장소 카드]`는 해시태그 바로 위.
 - 블로그 2편: `[썸네일]`이 제목 다음 첫 자리 · 태그 10개(첫 태그 `포항영일대횟집`) · `[장소 카드]`는 태그 앞.
 - 도입부·소제목·가격 문장은 5편 모두 서로 다르게 새로 썼습니다. 금지된 AI 틀(`~할 때 ~죠. 포항 영일대횟집은 ~`)·고정 문장 `포항 영일대횟집은` 0건.
@@ -34,7 +34,7 @@
 
 | 파일 | 내용 | 크기 | raw 주소 |
 | --- | --- | --- | --- |
-| `post.md` | 제목+본문 복사용 원고 · 형광펜 포인트 · 사진 배정 | 8 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe2/post.md |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | 8 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe2/post.md |
 | `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 (`포항 핫플 맛집 / 영일대횟집`) | 563 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe2/thumb_4cut.jpg |
 | `01.jpg` | 환호공원 스페이스워크 — 파란 하늘 아래 나선 계단 (썸네일 좌상) | 1100×825 · 168 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe2/01.jpg |
 | `02.jpg` | 스페이스워크 야경 — 조명 켜진 계단과 해 질 녘 하늘 (썸네일 우상) | 1600×721 · 198 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe2/02.jpg |
@@ -49,7 +49,7 @@
 
 | 파일 | 내용 | 크기 | raw 주소 |
 | --- | --- | --- | --- |
-| `post.md` | 제목+본문 복사용 원고 · 형광펜 포인트 · 사진 배정 | 7 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe3/post.md |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | 7 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe3/post.md |
 | `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 (`영일대 야경 맛집 / 영일대횟집`) | 566 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe3/thumb_4cut.jpg |
 | `01.jpg` | 영일대 해상누각 야경 — 불 켜진 누각과 물결 (썸네일 좌상) | 1024×768 · 127 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe3/01.jpg |
 | `02.jpg` | 2층 창가 테이블 — 창밖 영일대 바다와 백사장 (썸네일 우상) | 1200×900 · 277 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe3/02.jpg |
@@ -64,7 +64,7 @@
 
 | 파일 | 내용 | 크기 | raw 주소 |
 | --- | --- | --- | --- |
-| `post.md` | 제목+본문 복사용 원고 · 형광펜 포인트 · 사진 배정 | 8 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe4/post.md |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | 8 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe4/post.md |
 | `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 (`아이 동반 맛집 / 영일대횟집`) | 620 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe4/thumb_4cut.jpg |
 | `01.jpg` | 가자미구이와 회 상차림 — 구운 가자미와 흰살 회·멍게·반찬 (썸네일 좌상) | 1100×824 · 178 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe4/01.jpg |
 | `02.jpg` | 2층 홀 — 창가 테이블과 테이블 15개 (썸네일 우상) | 1600×1200 · 286 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik3105_cafe4/02.jpg |
@@ -79,7 +79,7 @@
 
 | 파일 | 내용 | 크기 | raw 주소 |
 | --- | --- | --- | --- |
-| `post.md` | 제목+본문 복사용 원고 · 형광펜 포인트 · 사진 배정 | 8 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kig3105_blog/post.md |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | 8 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kig3105_blog/post.md |
 | `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 (`1월 1일 해맞이 맛집 / 영일대횟집`) | 493 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kig3105_blog/thumb_4cut.jpg |
 | `01.jpg` | 스페이스워크 일출 — 붉은 해가 떠오르는 새해 아침 (썸네일 좌상) | 1095×1600 · 253 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kig3105_blog/01.jpg |
 | `02.jpg` | 영일대 해상누각 — 맑은 하늘 아래 누각과 바다 (썸네일 우상) | 1249×1600 · 237 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kig3105_blog/02.jpg |
@@ -96,7 +96,7 @@
 
 | 파일 | 내용 | 크기 | raw 주소 |
 | --- | --- | --- | --- |
-| `post.md` | 제목+본문 복사용 원고 · 형광펜 포인트 · 사진 배정 | 7 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik7889_blog/post.md |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | 7 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik7889_blog/post.md |
 | `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 (`부모님 칠순 맛집 / 영일대횟집`) | 589 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik7889_blog/thumb_4cut.jpg |
 | `01.jpg` | 영일대횟집 건물 외관 — 낮, 영일대해수욕장 앞 2층 (썸네일 좌상) | 1536×2048 · 476 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik7889_blog/01.jpg |
 | `02.jpg` | 룸 상차림 — 긴 테이블에 차린 회와 반찬 한 상 (썸네일 우상) | 1029×1400 · 261 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/day1_1226/kik7889_blog/02.jpg |
@@ -181,8 +181,8 @@
 
 - 금지어 0건: `신대구` `박달대게` `튀김` `지리` `알밥` `미역국` `100% 자연산` `양식` `매일` `연중무휴` `#서이추` `4~12` `64명` `대구횟집` `청가자미` `물회 7종` `20:50` `84명` `모둠회 대 150`
 - 정본: 경북 포항시 북구 해안로 227-1(두호동 131) · 054-242-0080 · 10:30~21:30(라스트오더 20:30) · 1월 1일·설·추석 당일 정상 영업 · 두무치 공영주차장 무료(도보 1분) · 홀 15테이블 · 룸 6~12명 · 단체석 최대 60명 · 자연산 위주 모둠회 90,000/130,000/160,000 · 참가자미회 100,000/140,000/170,000 · 도다리회 110,000/150,000/180,000 · 겨울 대방어회 110,000/160,000/210,000(시세 변동) · 대방어덮밥 25,000 · 대게 스페셜 200,000(1kg)/300,000(2kg)/350,000(2kg) · 물회 6종 19,000~32,000 · 전복죽 22,000 · 가자미구이 1마리 5,000 · 모둠회초밥 12P 20,000 · 게장볶음밥 3,000 · 콜키지 성인 1인당 5,000원(어린이 제외) · 유아의자·어린이 식기·캐리어 보관 · 케이지 동반(짖음이 심해 다른 손님께 피해가 될 경우 입장이 어려울 수 있습니다)
-- 카페 3편: 제목 `맛집` · 소제목 5개 질문형 · `[사진 1~5]` 순서 · `[썸네일]`·`[장소 카드]` 각 1 · 해시태그 16개(중복 0) · 형광펜 5곳
-- 블로그 2편: 제목 `맛집` · 소제목 4개 질문형 · `[사진 1~7]` 순서 · `[썸네일]`(제목 다음 첫 자리)·`[인용구]`·`[장소 카드]` 각 1 · 태그 10개(첫 태그 `포항영일대횟집`) · 형광펜 5곳
+- 카페 3편: 제목 `맛집` · 소제목 5개 질문형 · `[사진 1~5]` 순서 · `[썸네일]`·`[장소 카드]` 각 1 · 해시태그 16개(중복 0) · 1~2문장마다 빈 줄
+- 블로그 2편: 제목 `맛집` · 소제목 4개 질문형 · `[사진 1~7]` 순서 · `[썸네일]`(제목 다음 첫 자리)·`[인용구]`·`[장소 카드]` 각 1 · 태그 10개(첫 태그 `포항영일대횟집`) · 1~2문장마다 빈 줄
 - 썸네일 5장 1080×1080 · Jua 폰트 · 가운데 2줄 배지(`키워드 / 영일대횟집`) — 직접 열어 글씨 잘림·커서·이상 크롭 없음 확인
 - 사진 29장 + 썸네일 5장 MD5 34개 전부 다름 · `kik3105_1226` 12장과 겹침 0 · 최근 발행(12/24~26)과 겹침 0
 
@@ -194,7 +194,7 @@
 ■ 공통
 - 같은 날 먼저 올린 kik3105 블로그 1편+카페 1편(drafts/kik3105_1226)과 사진 0장 겹침. 사진은 아래 raw 주소에서 그대로 내려받아 1장씩 교차 배치. 사진을 새로 고르지 말 것.
 - 썸네일: 4컷 콜라주 가운데 `키워드 / 영일대횟집` 배지가 보이는 thumb_4cut.jpg를 대표사진으로 (블로그는 본문 맨 위에도).
-- 원고에 `(형광펜: 색)` 표시된 곳은 괄호를 지우고 그 말에 배경색 형광펜(노랑·분홍·하늘·연두).
+- 형광펜(배경색)은 쓰지 않음(모바일 가독성 우선). 문단 사이 빈 줄(엔터 2번)과 한 줄씩 적힌 가격은 그대로 유지.
 - `[소제목]` → 소제목 서식, `[인용구]` → 인용구, `[장소 카드]` → 네이버 장소(영일대횟집) 카드, `[썸네일]` → thumb_4cut.jpg.
 - 카페 3편: 전체공개, 외부 링크 카드 없음(URL은 글자만), [장소 카드]는 맨 아래(해시태그 바로 위).
 - 금지어 0건 확인 완료. 원고·제목·사진을 임의로 바꾸지 말 것.
