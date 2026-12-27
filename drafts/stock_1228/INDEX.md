@@ -1,14 +1,17 @@
-# 2026-12-28 새벽 비축 원고 — Day 2 로테이션 7편 (블로그 3 + 카페 4)
+# 2026-12-28 새벽 비축 원고 — Day 2 로테이션 7편 + Day 3 추가 4편 (총 11편)
 
-2026-12-28(월) 새벽 3시 비축 작업으로 만든 **Day 2 로테이션 7편**(블로그 3 + 카페 4)입니다.
-전부 `drafts/stock_1228/day2/<편명>/` 아래에 `post.md` · `01.jpg`~(07.jpg) · `thumb_4cut.jpg`로 들어 있습니다.
-같은 날 Day 1(12/27) 발행분 `drafts/day1_1226/` · `drafts/kik3105_1226/` 및 `sets_1225~1228`과 **사진 MD5 중복 0장**, 주제·도입부·소제목 전부 새로 썼습니다.
+2026-12-28(월) 새벽 3시 비축 작업으로 만든 **Day 2 로테이션 7편**(블로그 3 + 카페 4, `day2/`)과 여유 시간에 이어 만든 **Day 3 추가 4편**(블로그 2 + 카페 2, `day3/`), 총 **11편**입니다.
+전부 `drafts/stock_1228/<day2|day3>/<편명>/` 아래에 `post.md` · `01.jpg`~(07.jpg) · `thumb_4cut.jpg`로 들어 있습니다.
+같은 날 Day 1(12/27) 발행분 `drafts/day1_1226/` · `drafts/kik3105_1226/` 및 `sets_1225~1228`과 **사진 MD5 중복 0장**, 11편 사이에도 중복 0장, 주제·도입부·소제목 전부 새로 썼습니다.
 
 - 기본 주소: `https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/`
-- 실사 **41장**(블로그 7×3 + 카페 5×4) + 4컷 콜라주 썸네일 **7장** → MD5 **48개 전부 다름**
+- 실사 **65장**(블로그 7×5 + 카페 5×6) + 4컷 콜라주 썸네일 **11장** → MD5 **76개 전부 다름**
 - 금지어 **0건** · 형광펜 **0건** · 제목 `맛집` 포함 · `pohang-travel` 링크 글당 정확히 1회 · 정본 가격·정보 누락 0건
+- 12/28~29 순환용 기본 7편(`day2/`)이 먼저 완성·푸시되었고, 03:30 전 여유가 있어 `day3/` 4편을 추가해 같은 커밋 흐름에 올렸습니다.
 
-## 1. 일곱 편 한눈에 보기
+## 1. 열한 편 한눈에 보기
+
+### Day 2 (`day2/`) — 로테이션 기본 7편
 
 | # | 폴더 | 대상 | 제목 (1안) | 주제·타깃 | 사진 | 태그 | 글자 수(공백 제외) | 썸네일 배지 / 색 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,6 +22,15 @@
 | 5 | `cafe2_hotple/` | 카페 `내가 조선의 핫플이다` | 포항 핫플 맛집, 영일대 해상누각 사진 찍고 2층 창가에서 겨울 점심 | 영일대 핫플 — 해상누각 낮·밤 사진 → 해변 산책 → 2층 창가 점심 | 5장 `01~05.jpg` | 해시태그 16개 | 1,928자 | `영일대 핫플 맛집 / 영일대횟집` (딥바이올렛 `#4C1D95`) |
 | 6 | `cafe3_beauty/` | 카페 `맛집 멋집 뷰티` | 포항 오션뷰 맛집, 2층 창가·룸 6~12명·단체석 60명 자리 고르기 | 좌석 가이드 — 2층 통창 오션뷰·룸 6~12명·단체석 60명·홀 15테이블 | 5장 `01~05.jpg` | 해시태그 16개 | 1,889자 | `오션뷰 좌석 맛집 / 영일대횟집` (올리브그린 `#3F6212`) |
 | 7 | `cafe4_pohangmatjip/` | 카페 `포항 맛집 카페` | 포항 횟집 맛집 메뉴판 총정리, 모둠회 90,000원부터 대게 스페셜까지 | 메뉴판 총정리 — 회 종류별 가격·대게 스페셜·물회 6종·밥 메뉴 | 5장 `01~05.jpg` | 해시태그 16개 | 1,693자 | `포항 메뉴판 맛집 / 영일대횟집` (딥머스타드 `#A16207`) |
+
+### Day 3 (`day3/`) — 추가 4편 (예약·설 연휴·인원별 주문·위치)
+
+| # | 폴더 | 대상 | 제목 (1안) | 주제·타깃 | 사진 | 태그 | 글자 수(공백 제외) | 썸네일 배지 / 색 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 8 | `blog4_kig3105/` | 블로그 `kig3105` | 포항 횟집 맛집 예약 가이드, 전화·네이버 예약·사전 주문 메뉴판 3가지 | 예약 3가지 통로 — 전화 054-242-0080·네이버 예약·사전 주문 메뉴판 | 7장 `01~07.jpg` | 10개 | 1,560자 | `포항 예약 맛집 / 영일대횟집` (스카이블루 `#0369A1`) |
+| 9 | `blog5_kik7889/` | 블로그 `kik7889` | 포항 설 연휴 맛집, 설 당일도 정상 영업에 룸 6~12명 가족 외식 | 설 연휴 — 설·추석 당일 정상 영업·룸 6~12명·단체석 60명 | 7장 `01~07.jpg` | 10개 | 1,511자 | `설 연휴 맛집 / 영일대횟집` (바이올렛 `#6D28D9`) |
+| 10 | `cafe5_matjip/` | 카페 `내가 조선의 맛집이다` | 포항 횟집 맛집 인원별 주문 가이드, 2인은 모둠회 소·4인은 대게 스페셜 | 인원별 주문 — 2인 모둠회 소·물회·덮밥 / 3~4인 모둠회 중·대·대게 스페셜 | 5장 `01~05.jpg` | 해시태그 16개 | 1,864자 | `인원별 주문 맛집 / 영일대횟집` (딥레드 `#B91C1C`) |
+| 11 | `cafe6_pohangmatjip/` | 카페 `포항 맛집 카페` | 포항 영일대 횟집 맛집 위치와 찾아가는 길, 해안로 227-1 2층·무료 주차 | 위치·찾아가는 길 — 해안로 227-1 2층·두무치 공영주차장·주변 산책 코스 | 5장 `01~05.jpg` | 해시태그 16개 | 1,844자 | `찾아가는 길 맛집 / 영일대횟집` (딥시안 `#155E75`) |
 
 - 원고 형식: 첫 줄 `제목:` + 본문 한 코드 블록, `[썸네일]` · `[인용구]`(블로그만) · `[소제목]` · `[사진 N]` · `[장소 카드]` 자리 표시.
 - 블로그 3편: 소제목 **4개** 전부 질문형(`?`) · `[썸네일]`이 제목 다음 첫 자리 · `[인용구]` 1개 · `[장소 카드]`는 태그 앞 · 태그 10개(첫 태그 `포항영일대횟집`).
@@ -147,7 +159,73 @@
 | `04.jpg` | 기본 찬 — 검은 접시에 담아낸 여섯 가지 반찬 | 1440×1047 · 181 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day2/cafe4_pohangmatjip/04.jpg |
 | `05.jpg` | 상차림 — 회와 매운탕·반찬이 함께 오른 테이블 (썸네일 좌하) | 1600×1067 · 285 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day2/cafe4_pohangmatjip/05.jpg |
 
-## 4. 사진 출처·검증표 (41장 전부 직접 눈으로 확인)
+### Day 3 — `day3/` 4편 파일 목록
+
+#### blog4_kig3105 — 블로그 `kig3105` · 예약·사전 주문 가이드
+
+- 주제: 예약 3가지 통로(전화 054-242-0080 · 네이버 예약 · 홈페이지 사전 주문 메뉴판) · 예약 전 알려 줄 것(인원·시간·룸·유아의자·캐리어·반려견·대방어 시세)
+- 썸네일: `thumb_4cut.jpg` (1080×1080 · Jua 4컷 콜라주 · 배지 `포항 예약 맛집 / 영일대횟집` · 스카이블루 `#0369A1`)
+
+| 파일 | 내용 | 크기 | raw 주소 |
+| --- | --- | --- | --- |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | — | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/post.md |
+| `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 | 630 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/thumb_4cut.jpg |
+| `01.jpg` | 수족관 안 활어 — 유리 너머로 보이는 수조 (썸네일 좌상) | 1600×1216 · 379 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/01.jpg |
+| `02.jpg` | 모둠회 한 접시 — 흰 접시에 둥글게 펼쳐 담은 회 (썸네일 우상) | 1200×1600 · 360 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/02.jpg |
+| `03.jpg` | 상차림 — 물회와 전·반찬이 오른 테이블 (썸네일 좌하) | 1400×1355 · 296 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/03.jpg |
+| `04.jpg` | 상차림 — 큰 흰 접시 회와 검은 접시 반찬 | 1598×1600 · 348 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/04.jpg |
+| `05.jpg` | 대게 다리 접사 — 흰 천 위에 올린 찜 대게 (썸네일 우하) | 1200×1600 · 267 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/05.jpg |
+| `06.jpg` | 전복 껍데기에 담은 밥 — 김가루와 참깨를 올린 한 입 | 1600×1067 · 198 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/06.jpg |
+| `07.jpg` | 상차림 — 회와 반찬이 함께 오른 테이블 | 1440×960 · 317 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/07.jpg |
+
+#### blog5_kik7889 — 블로그 `kik7889` · 설 연휴 정상 영업
+
+- 주제: 설·추석 당일 정상 영업 · 1월 1일 정상 영업 · 룸 6~12명·단체석 60명 · 주차·콜키지
+- 썸네일: `thumb_4cut.jpg` (1080×1080 · Jua 4컷 콜라주 · 배지 `설 연휴 맛집 / 영일대횟집` · 바이올렛 `#6D28D9`)
+
+| 파일 | 내용 | 크기 | raw 주소 |
+| --- | --- | --- | --- |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | — | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/post.md |
+| `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 | 534 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/thumb_4cut.jpg |
+| `01.jpg` | 해안 산책로 — 푸른 하늘 아래 이어지는 길 | 1200×900 · 95 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/01.jpg |
+| `02.jpg` | 상차림 — 회와 물회·반찬이 오른 테이블 (썸네일 좌상) | 1400×1050 · 261 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/02.jpg |
+| `03.jpg` | 상차림 — 작은 접시 반찬과 밥·국이 오른 테이블 (썸네일 우상) | 1440×1068 · 195 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/03.jpg |
+| `04.jpg` | 상차림 — 회 접시와 반찬이 오른 테이블 | 1600×1067 · 267 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/04.jpg |
+| `05.jpg` | 대게 다리 접사 — 붉은 다리 살 (썸네일 좌하) | 720×1280 · 79 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/05.jpg |
+| `06.jpg` | 상차림 — 큰 접시 회와 검은 접시 반찬 | 750×1000 · 165 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/06.jpg |
+| `07.jpg` | 대게 한 접시 — 다리를 펼쳐 담은 찜 대게 (썸네일 우하) | 846×1128 · 194 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/07.jpg |
+
+#### cafe5_matjip — 카페 `내가 조선의 맛집이다` · 인원별 주문 가이드
+
+- 주제: 2인 모둠회 소 90,000원·물회·대방어덮밥 / 3~4인 모둠회 중·대·대게 스페셜 / 회·물회·밥 메뉴 가격
+- 썸네일: `thumb_4cut.jpg` (1080×1080 · Jua 4컷 콜라주 · 배지 `인원별 주문 맛집 / 영일대횟집` · 딥레드 `#B91C1C`)
+
+| 파일 | 내용 | 크기 | raw 주소 |
+| --- | --- | --- | --- |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | — | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/post.md |
+| `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 | 672 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/thumb_4cut.jpg |
+| `01.jpg` | 상차림 — 회 접시와 검은 접시 반찬, 잔을 올린 테이블 (썸네일 좌상) | 1600×955 · 288 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/01.jpg |
+| `02.jpg` | 회 한 접시 — 흰살과 붉은 살을 부채꼴로 펼친 회 (썸네일 우상) | 1128×877 · 246 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/02.jpg |
+| `03.jpg` | 상차림 — 비빔 국수와 국물 메뉴가 오른 테이블 (썸네일 좌하) | 1600×1600 · 427 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/03.jpg |
+| `04.jpg` | 밥에 양념을 곁들이는 상 — 작은 반찬과 함께 | 846×1014 · 170 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/04.jpg |
+| `05.jpg` | 회 한 접시 — 흰살과 붉은 살을 둥글게 담은 회 (썸네일 우하) | 1200×934 · 245 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/05.jpg |
+
+#### cafe6_pohangmatjip — 카페 `포항 맛집 카페` · 위치·찾아가는 길
+
+- 주제: 위치·주소(해안로 227-1 · 두호동 131 2층) · 주차(두무치 공영주차장 무료) · 주변 산책 코스(영일대해변·해상누각·라한호텔·스페이스워크)
+- 썸네일: `thumb_4cut.jpg` (1080×1080 · Jua 4컷 콜라주 · 배지 `찾아가는 길 맛집 / 영일대횟집` · 딥시안 `#155E75`)
+
+| 파일 | 내용 | 크기 | raw 주소 |
+| --- | --- | --- | --- |
+| `post.md` | 제목+본문 복사용 원고 · 사진 배정 | — | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/post.md |
+| `thumb_4cut.jpg` | 4컷 콜라주 썸네일 1080×1080 | 413 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/thumb_4cut.jpg |
+| `01.jpg` | 영일대해변과 라한호텔 — 해변 산책로에서 본 전경 (썸네일 좌상) | 1600×1200 · 367 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/01.jpg |
+| `02.jpg` | 영일대해수욕장 겨울 바다 — 파란 하늘과 백사장 (썸네일 우상) | 880×658 · 45 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/02.jpg |
+| `03.jpg` | 영일만 바다와 해 질 녘 하늘 — 배 한 척 | 856×642 · 94 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/03.jpg |
+| `04.jpg` | 밤바다 건너 도시 불빛 — 영일만 야경 (썸네일 좌하) | 1600×1200 · 145 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/04.jpg |
+| `05.jpg` | 스페이스워크 계단 — 파란 하늘 아래 오르는 길 (썸네일 우하) | 1224×1600 · 277 KB | https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/05.jpg |
+
+## 4. 사진 출처·검증표 (65장 전부 직접 눈으로 확인)
 
 | 세트 | 자리 | 원본(`yeongildae-photos`) | MD5(앞 10) | 확인 |
 | --- | --- | --- | --- | --- |
@@ -192,8 +270,32 @@
 | `cafe4_pohangmatjip` | 03 | `food/modumhoe_05.jpg` | `d3f9d582f9` | 눈으로 확인 |
 | `cafe4_pohangmatjip` | 04 | `real_1223/food/side_dishes_01.jpg` | `01995133ec` | 눈으로 확인 |
 | `cafe4_pohangmatjip` | 05 | `food/table_set_29.jpg` | `1fc0331658` | 눈으로 확인 |
+| `blog4_kig3105` | 01 | `interior/aquarium_02.jpg` | `4b8ddbc752` | 눈으로 확인 |
+| `blog4_kig3105` | 02 | `food/modumhoe_01.jpg` | `79993777b7` | 눈으로 확인 |
+| `blog4_kig3105` | 03 | `food/table_set_06.jpg` | `eb1dc6f22e` | 눈으로 확인 |
+| `blog4_kig3105` | 04 | `food/table_set_07.jpg` | `658f585fe9` | 눈으로 확인 |
+| `blog4_kig3105` | 05 | `food/maeuntang_07.jpg` | `20ef552c8f` | 눈으로 확인 |
+| `blog4_kig3105` | 06 | `food/jeon_03.jpg` | `fd2515425e` | 눈으로 확인 |
+| `blog4_kig3105` | 07 | `food/table_set_31.jpg` | `6ff5583d1d` | 눈으로 확인 |
+| `blog5_kik7889` | 01 | `pohang/coast_walk_02.jpg` | `1a7fcc2456` | 눈으로 확인 |
+| `blog5_kik7889` | 02 | `food/table_set_32.jpg` | `8dc33f51b4` | 눈으로 확인 |
+| `blog5_kik7889` | 03 | `food/table_set_34.jpg` | `34ef01c77a` | 눈으로 확인 |
+| `blog5_kik7889` | 04 | `food/table_set_30.jpg` | `56fb509b87` | 눈으로 확인 |
+| `blog5_kik7889` | 05 | `food/daegae_08.jpg` | `6f0bebafd2` | 눈으로 확인 |
+| `blog5_kik7889` | 06 | `food/table_set_10.jpg` | `f9feba1b97` | 눈으로 확인 |
+| `blog5_kik7889` | 07 | `food/daegae_01.jpg` | `621eeb74c9` | 눈으로 확인 |
+| `cafe5_matjip` | 01 | `food/table_set_01.jpg` | `2469c59aed` | 눈으로 확인 |
+| `cafe5_matjip` | 02 | `food/hoe_plate_06.jpg` | `e46668a670` | 눈으로 확인 |
+| `cafe5_matjip` | 03 | `food/table_set_09.jpg` | `04f37c246e` | 눈으로 확인 |
+| `cafe5_matjip` | 04 | `food/maeuntang_04.jpg` | `ed95337f2e` | 눈으로 확인 |
+| `cafe5_matjip` | 05 | `food/hoe_plate_07.jpg` | `5b4cc6b693` | 눈으로 확인 |
+| `cafe6_pohangmatjip` | 01 | `real_1223/pohang/lahan_hotel_day_01.jpg` | `2cbf01ad55` | 눈으로 확인 |
+| `cafe6_pohangmatjip` | 02 | `pohang/yeongildae_beach_04.jpg` | `821af68fad` | 눈으로 확인 |
+| `cafe6_pohangmatjip` | 03 | `pohang/sunset_04.jpg` | `d2fc757de6` | 눈으로 확인 |
+| `cafe6_pohangmatjip` | 04 | `real_1223/pohang/posco_night_01.jpg` | `0ddd3c7621` | 눈으로 확인 |
+| `cafe6_pohangmatjip` | 05 | `real_1223/pohang/spacewalk_stairs_02.jpg` | `4f04bc9843` | 눈으로 확인 |
 
-### 4컷 썸네일 7장
+### 4컷 썸네일 11장
 
 | 세트 | 배지 (위 / 아래) | 색 (흰 글씨 대비) | 4컷 (좌상→우상→좌하→우하) | MD5(앞 10) |
 | --- | --- | --- | --- | --- |
@@ -204,15 +306,19 @@
 | `cafe2_hotple` | `영일대 핫플 맛집 / 영일대횟집` | 딥바이올렛 `#4C1D95` (10.95) | 01 해상누각 야경 · 02 겨울 바다 · 04 창가 상차림 · 05 모둠회 | `d1dc0de71f` |
 | `cafe3_beauty` | `오션뷰 좌석 맛집 / 영일대횟집` | 올리브그린 `#3F6212` (7.08) | 01 2층 홀 · 03 넓은 홀 · 04 모둠회 상차림 · 05 참가자미회 | `d71884e8b2` |
 | `cafe4_pohangmatjip` | `포항 메뉴판 맛집 / 영일대횟집` | 딥머스타드 `#A16207` (4.92) | 01 회 한 접시 · 02 대게 한 접시 · 05 상차림 · 03 모둠회 | `6f028575be` |
+| `blog4_kig3105` | `포항 예약 맛집 / 영일대횟집` | 스카이블루 `#0369A1` (5.93) | 01 수족관 · 02 모둠회 · 03 상차림 · 05 대게 다리 | `8ed89e1ff5` |
+| `blog5_kik7889` | `설 연휴 맛집 / 영일대횟집` | 바이올렛 `#6D28D9` (7.10) | 02 상차림 · 03 상차림 · 05 대게 다리 · 07 대게 한 접시 | `92e7b0956d` |
+| `cafe5_matjip` | `인원별 주문 맛집 / 영일대횟집` | 딥레드 `#B91C1C` (6.47) | 01 상차림 · 02 회 한 접시 · 03 상차림 · 05 회 한 접시 | `f3ae64f60c` |
+| `cafe6_pohangmatjip` | `찾아가는 길 맛집 / 영일대횟집` | 딥시안 `#155E75` (7.27) | 01 영일대해변과 라한호텔 · 02 겨울 바다 · 04 밤바다 불빛 · 05 스페이스워크 계단 | `aa327f35d3` |
 
-- 7색 모두 Day 1·kik3105_1226 배지색(`#A32638`·`#1D5E7A`·`#C2410C`·`#5B21B6`·`#166534`·`#1E40AF`·`#9D174D`)과 겹치지 않으며, 흰 글씨 대비 4.5:1 이상입니다.
-- 다섯 장 모두 결과물을 직접 열어(`read_file`) 글씨 잘림·커서·이상 크롭 없음을 확인했습니다.
+- 15색 모두 Day 1·kik3105_1226 배지색(`#A32638`·`#1D5E7A`·`#C2410C`·`#5B21B6`·`#166534`·`#1E40AF`·`#9D174D`)과 겹치지 않으며, 흰 글씨 대비 4.5:1 이상입니다.
+- 열한 장 모두 결과물을 직접 열어(`read_file`) 글씨 잘림·커서·이상 크롭 없음을 확인했습니다.
 
 ### 사진 중복·제외 확인
 
-- **41장 + 썸네일 7장 = 48개 MD5 전부 다름(중복 0)**, 세트 간 4컷 조합도 모두 다름.
+- **65장 + 썸네일 11장 = 76개 MD5 전부 다름(중복 0)**, 세트 간 4컷 조합도 모두 다름.
 - **최근 세트와 겹침 0장** — `sets_1225`·`sets_1226`·`sets_1227`·`sets_1228`·`drafts/day1_1226`·`drafts/kik3105_1226`(Day 1 7편 포함) 대조 결과 0장.
-- (참고) 12/20~24 이전 세트·비축(`sets_1222~1224`·`drafts/stock_1220`·`drafts/stock_1223`)와는 38장 겹칩니다. 저장소 전체 253장 중 한 번도 쓰지 않은 깨끗한 실사가 10장 남짓뿐이라 41장을 전부 새 사진으로 채울 수 없어, **최근 발행 세트와 0장**을 기준으로 하고 최근 사용 빈도가 낮은 컷을 우선 골랐습니다.
+- (참고) 12/20~24 이전 세트·비축(`sets_1222~1224`·`drafts/stock_1220`·`drafts/stock_1223`)와는 65장 중 52장이 겹칩니다. 저장소 전체 253장 중 한 번도 쓰지 않은 깨끗한 실사가 10장 남짓뿐이라 65장을 전부 새 사진으로 채울 수 없어, **최근 발행 세트와 0장**을 기준으로 하고 최근 사용 빈도가 낮은 컷을 우선 골랐습니다.
 - 절대 제외 확인: `interior/xmas_tree_01`(커서), `food/daebangeo_01`(워터마크), `food/modumhoe_02`·`real_1223/food/modumhoe_02`(드라이아이스·금박), `food/daebangeo_02`·`daebangeo_03`·`hoe_plate_02`·`hoe_plate_11`(금박), `food/jeonbokjuk_*`(오표기), `albap_*`, 글자 오버레이 `table_set_18`·`19`·`24`·`26`·`mulhoe_noodle_01`·`03`·`hoe_plate_01`, `*_official`, 옛 정면 외관 `facade_01`·`facade_02`, 비 오는 날 컷 `room_03`·`table_set_27`, `table_set_08`·`13`·`15`·`21`·`11`, `hall_12`, `window_seat_03`.
 
 ## 5. 제목·주제 대조 (중복 0)
@@ -226,18 +332,23 @@
 | `cafe2_hotple` | 포항 핫플 맛집, 영일대 해상누각 사진 찍고 2층 창가에서 겨울 점심 | 영일대 야경 맛집, 해상누각 불빛 아래 2층 창가에서 먹는 저녁 한 상 | 0.286 |
 | `cafe3_beauty` | 포항 오션뷰 맛집, 2층 창가·룸 6~12명·단체석 60명 자리 고르기 | 겨울 가족 모임·환갑·칠순 맛집 — 6~12명 프라이빗 룸과 단체석 60명 | 0.211 |
 | `cafe4_pohangmatjip` | 포항 횟집 맛집 메뉴판 총정리, 모둠회 90,000원부터 대게 스페셜까지 | 포항 영일대 대게 스페셜 횟집 | 0.167 |
+| `blog4_kig3105` | 포항 횟집 맛집 예약 가이드, 전화·네이버 예약·사전 주문 메뉴판 3가지 | 포항 횟집·맛집 사전 주문 | 0.212 |
+| `blog5_kik7889` | 포항 설 연휴 맛집, 설 당일도 정상 영업에 룸 6~12명 가족 외식 | 크리스마스 맛집, 12월 25일 정상영업 대게 스페셜 가족 외식 | 0.204 |
+| `cafe5_matjip` | 포항 횟집 맛집 인원별 주문 가이드, 2인은 모둠회 소·4인은 대게 스페셜 | 포항 횟집 맛집 메뉴판 총정리, 모둠회 90,000원부터 대게 스페셜까지 | 0.229 |
+| `cafe6_pohangmatjip` | 포항 영일대 횟집 맛집 위치와 찾아가는 길, 해안로 227-1 2층·무료 주차 | 포항 영일대횟집 (경북 포항시 북구 해안로 227-1) | 0.317 |
 
-- 대조 코퍼스: `work/kik3105_1226/title_corpus.json` 184건 + `title_corpus_docs.json` 261건 + `kik3105_1226` 2편 + Day 1 5편 = **452건**. 최고 유사도 0.286(합격선 0.5), 서로 간 유사도 0.35 미만.
-- Day 1(12/27) 주제와 겹치지 않는 새 각도: ① 비용 가이드(상차림비·콜키지·주차) ② 대게 스페셜 상차림·게장볶음밥 ③ 늦은 저녁·라스트오더 20:30 ④ 물회 6종 ⑤ 해상누각 핫플·사진 ⑥ 좌석 가이드(창가·룸·단체석) ⑦ 메뉴판 총정리.
+- 대조 코퍼스: `work/kik3105_1226/title_corpus.json` 184건 + `title_corpus_docs.json` 261건 + `kik3105_1226` 2편 + Day 1 5편 + Day 2 7편 = **459건**. 최고 유사도 0.317(합격선 0.5), 서로 간 유사도 0.35 미만.
+- Day 1(12/27)·Day 2 주제와 겹치지 않는 새 각도 — Day 2: ① 비용 가이드(상차림비·콜키지·주차) ② 대게 스페셜 상차림·게장볶음밥 ③ 늦은 저녁·라스트오더 20:30 ④ 물회 6종 ⑤ 해상누각 핫플·사진 ⑥ 좌석 가이드(창가·룸·단체석) ⑦ 메뉴판 총정리 · Day 3: ⑧ 예약·사전 주문 3가지 통로 ⑨ 설 연휴 정상 영업·가족 외식 ⑩ 인원별 주문 가이드 ⑪ 위치·찾아가는 길.
 
-## 6. 검사 결과 (`work/stock_1228/check.py` → PASS)
+## 6. 검사 결과 (`work/stock_1228/check_all.py` → PASS, 11편 전체)
 
 - 금지어 0건: `신대구` `박달대게` `튀김` `지리` `알밥` `미역국` `100% 자연산` `양식` `매일` `연중무휴` `#서이추` `4~12` `64명` `물회 7종` `20:50` `84명` `**` `형광펜`
 - 형광펜 0건 — `post.md` 전체에 `형광펜` 문자 없음(배경색 강조 없이 문단 빈 줄로 정리).
 - 링크: `https://pohang-travel.vercel.app` 글당 **정확히 1회** · `https://영일대횟집.kr`·`/preorder.html`·`naver.me/F5sws4KS` 전 편 포함.
 - 정본 전 편 포함: 경북 포항시 북구 해안로 227-1 · 두호동 131 · 054-242-0080 · 10:30~21:30(라스트오더 20:30) · 1월 1일·설·추석 정상 영업 · 두무치 공영주차장 무료(도보 1분) · 홀 15테이블 · 룸 6~12명 · 단체석 최대 60명 · 상차림비 없음 · 유아의자·어린이 식기·캐리어 보관 · 콜키지 성인 1인당 5,000원(어린이 제외) · 반려견 케이지 문구 · 자연산 위주로 · 전 메뉴 가격(모둠회 90,000/130,000/160,000 · 참가자미회 100,000/140,000/170,000 · 도다리회 110,000/150,000/180,000 · 대방어회 110,000/160,000/210,000 시세 · 대게 스페셜 200,000/300,000/350,000 · 물회 6종 19,000~32,000 · 대방어덮밥 25,000 · 모둠회초밥 12P 20,000 · 전복죽 22,000 · 가자미구이 5,000 · 게장볶음밥 3,000).
 - 문단 1~2문장마다 빈 줄 · 메뉴/가격 한 줄씩(검사 통과).
-- 썸네일 7장 1080×1080 · Jua 폰트 · 가운데 2줄 배지 — 직접 열어 글씨 잘림·커서·이상 크롭 없음 확인.
+- 썸네일 11장 1080×1080 · Jua 폰트 · 가운데 2줄 배지 — 직접 열어 글씨 잘림·커서·이상 크롭 없음 확인.
+- 썸네일 배지색 15색 전부 서로 다름(Day 1 7색과도 겹침 없음) · 흰 글씨 대비 4.5:1 이상.
 
 ## 7. 인절미 전달용 (그대로 복붙)
 
@@ -336,4 +447,54 @@
   https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day2/cafe4_pohangmatjip/03.jpg
   https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day2/cafe4_pohangmatjip/04.jpg
   https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day2/cafe4_pohangmatjip/05.jpg
+
+[Day 3 추가 4편 — 2026-12-28 새벽 비축 · 블로그 2(kig3105·kik7889) + 카페 2(kik3105)]
+
+■ 8. blog4_kig3105 — 블로그 kig3105 · 예약·사전 주문 가이드
+- 제목: 포항 횟집 맛집 예약 가이드, 전화·네이버 예약·사전 주문 메뉴판 3가지
+- 원고: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/post.md
+- 썸네일: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/thumb_4cut.jpg
+- 사진 1~7:
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/01.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/02.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/03.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/04.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/05.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/06.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog4_kig3105/07.jpg
+
+■ 9. blog5_kik7889 — 블로그 kik7889 · 설 연휴 정상 영업·가족 외식
+- 제목: 포항 설 연휴 맛집, 설 당일도 정상 영업에 룸 6~12명 가족 외식
+- 원고: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/post.md
+- 썸네일: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/thumb_4cut.jpg
+- 사진 1~7:
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/01.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/02.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/03.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/04.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/05.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/06.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/blog5_kik7889/07.jpg
+
+■ 10. cafe5_matjip — 카페 kik3105 · `내가 조선의 맛집이다` (전체공개) · 인원별 주문 가이드
+- 제목: 포항 횟집 맛집 인원별 주문 가이드, 2인은 모둠회 소·4인은 대게 스페셜
+- 원고: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/post.md
+- 썸네일: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/thumb_4cut.jpg
+- 사진 1~5:
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/01.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/02.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/03.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/04.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe5_matjip/05.jpg
+
+■ 11. cafe6_pohangmatjip — 카페 kik3105 · `포항 맛집 카페` (전체공개) · 위치·찾아가는 길
+- 제목: 포항 영일대 횟집 맛집 위치와 찾아가는 길, 해안로 227-1 2층·무료 주차
+- 원고: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/post.md
+- 썸네일: https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/thumb_4cut.jpg
+- 사진 1~5:
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/01.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/02.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/03.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/04.jpg
+  https://raw.githubusercontent.com/kik3105-star/yeongildae-photos/main/drafts/stock_1228/day3/cafe6_pohangmatjip/05.jpg
 ```
